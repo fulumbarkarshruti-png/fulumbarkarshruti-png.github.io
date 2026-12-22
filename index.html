@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shruti Fulumbarkar's data analytics and AI project portfolio.">
+  <title>Shruti Fulumbarkar | Data &amp; AI Portfolio</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#131b30; --text:#f4f7ff; --muted:#a9b4c9; --accent:#68e0ca; --line:#293650; }
+    * { box-sizing:border-box } body { margin:0; background:radial-gradient(ellipse at 80% 0,#182858 0,transparent 42%),var(--bg); color:var(--text); font:16px/1.6 Inter,Segoe UI,Arial,sans-serif }
+    a { color:inherit } .wrap { width:min(1100px,calc(100% - 36px)); margin:auto }
+    header { padding:78px 0 54px } .eyebrow { color:var(--accent); font-weight:700; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem }
+    h1 { font-size:clamp(2.4rem,7vw,4.6rem); line-height:1.05; letter-spacing:-.045em; margin:14px 0 }
+    header p { max-width:670px; color:var(--muted); font-size:1.12rem } .chips { display:flex; flex-wrap:wrap; gap:9px; margin-top:22px }
+    .chip { border:1px solid var(--line); border-radius:999px; padding:5px 12px; color:#d4def0; font-size:.86rem }
+    h2 { margin:0 0 20px; font-size:1.8rem } .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; padding-bottom:52px }
+    .card { background:linear-gradient(145deg,#17213a,#11182a); border:1px solid var(--line); border-radius:18px; overflow:hidden; display:flex; flex-direction:column }
+    .preview { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#0c1322; border-bottom:1px solid var(--line) }
+    .body { padding:20px; display:flex; flex-direction:column; flex:1 } .type { color:var(--accent); font-size:.77rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase }
+    h3 { margin:5px 0 8px; font-size:1.25rem } .body p { color:var(--muted); margin:0 0 16px }
+    .tags { color:#c4cee0; font-size:.82rem; margin-top:auto!important; padding-bottom:15px }
+    .actions { display:flex; gap:10px; flex-wrap:wrap } .btn { text-decoration:none; display:inline-block; border:1px solid #41516e; padding:8px 13px; border-radius:9px; font-weight:650; font-size:.9rem }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#071411 } .btn:hover { transform:translateY(-1px) }
+    .no-image { aspect-ratio:16/9; display:grid; place-items:center; color:#d1d9e9; background:linear-gradient(135deg,#173451,#1e2250); font-size:3rem }
+    footer { border-top:1px solid var(--line); color:var(--muted); padding:22px 0 38px; font-size:.9rem }
+    @media(max-width:720px){header{padding:52px 0 36px}.projects{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="eyebrow">Data Analytics · Python · Power BI</div>
+    <h1>Shruti Fulumbarkar</h1>
+    <p>Data analyst building practical dashboards, machine learning projects, and interactive apps that turn data into clear insights.</p>
+    <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Streamlit</span></div>
+  </header>
+  <main class="wrap">
+    <h2>Selected Projects</h2>
+    <section class="projects">
+      <article class="card">
+        <img class="preview" src="sbi-dashboard.png" alt="SBI Bank Management Dashboard screenshot">
+        <div class="body"><div class="type">Power BI · Dashboard</div><h3>SBI Bank Management Dashboard</h3><p>Dashboard preview covering customer and deposit KPIs, loan performance, NPA customers, churn, card categories, income categories, and monthly trends.</p><p class="tags">Power BI · DAX · Data visualization</p><div class="actions"><a class="btn primary" href="sbi-dashboard.png">View dashboard image</a></div></div>
+      </article>
+      <article class="card">
+        <img class="preview" src="finance-dashboard.png" alt="Finance Dashboard screenshot">
+        <div class="body"><div class="type">Finance · Dashboard</div><h3>Finance Dashboard</h3><p>Interactive overview of customers, loans, transaction volume, loan status, transaction types, categories, and monthly transaction amounts.</p><p class="tags">Power BI · Finance analytics · KPIs</p><div class="actions"><a class="btn primary" href="https://shruti-finance-dashboard.streamlit.app/" target="_blank" rel="noopener">Open live app</a><a class="btn" href="finance-dashboard.png">View screenshot</a></div></div>
+      </article>
+      <article class="card">
+        <div class="no-image" aria-hidden="true">✦</div>
+        <div class="body"><div class="type">AI · Data analysis</div><h3>AI Data Analyst Chatbot</h3><p>Streamlit app for exploring data and getting analytics insights through an interactive chat-style experience.</p><p class="tags">Python · Pandas · Streamlit</p><div class="actions"><a class="btn primary" href="https://ai-data-analyst-chatbot-tgcyz8jrsh9cf7zsvxxasq.streamlit.app/" target="_blank" rel="noopener">Open live app</a></div></div>
+      </article>
+      <article class="card">
+        <div class="no-image" aria-hidden="true">₹</div>
+        <div class="body"><div class="type">Machine learning · Prediction</div><h3>Insurance Expense Prediction</h3><p>Regression app that estimates insurance expenses from customer details such as age, BMI, smoking status, and region.</p><p class="tags">Python · scikit-learn · Streamlit</p><div class="actions"><a class="btn primary" href="https://insurance-project-tba4ycohjqpb6kjet4zfg4.streamlit.app/" target="_blank" rel="noopener">Open live app</a></div></div>
+      </article>
+      <article class="card">
+        <div class="no-image" aria-hidden="true">🏏</div>
+        <div class="body"><div class="type">AI · Chatbot</div><h3>Cricket Chatbot</h3><p>Interactive chatbot for cricket questions and fan-friendly information about the game.</p><p class="tags">AI · Chatbot · Streamlit</p><div class="actions"><a class="btn primary" href="https://cricket-chatbot-4r25thh5vmpkwg9cuzsqbe.streamlit.app/" target="_blank" rel="noopener">Open live app</a></div></div>
+      </article>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Shruti Fulumbarkar · Project previews and live app links</div></footer>
+</body>
+</html>
